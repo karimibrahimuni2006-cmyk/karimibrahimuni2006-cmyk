@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Karim Ibrahim 👋
 
-<!--
-**karimibrahimuni2006-cmyk/karimibrahimuni2006-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Student | AI & Machine Learning Enthusiast**
 
-Here are some ideas to get you started:
+Faculty of Science, Capital University (formerly Helwan University) · Cairo, Egypt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently building my knowledge in Python, SQL, and machine learning. I'm also familiar with Git and using Linux, and I'm applying what I learn through academic projects.
+
+## 🛠️ Technical skills
+
+`Python` · `SQL` · `Git` · `Linux`
+
+**Currently learning:** Artificial Intelligence and Machine Learning
+
+## 🚀 Featured project
+
+### [Voice-Enhanced Linux](https://github.com/ZyadEhab/Voice_Enhanced_Linux)
+
+University team project: an offline, bilingual voice-control layer for Ubuntu supporting Arabic and English.
+
+## 🤝 Connect with me
+
+[LinkedIn — Karim Ibrahim](https://www.linkedin.com/in/karim-ibrahim-ba675b372/)
